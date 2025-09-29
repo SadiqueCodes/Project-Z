@@ -1,9 +1,9 @@
 import React from 'react'
 import { NavigationContainer } from '@react-navigation/native'
 import { createStackNavigator } from '@react-navigation/stack'
-import TabNavigator from './TabNavigator'
 
-// Import additional screens that will be navigated to from tabs
+// Import screens directly (no more TabNavigator)
+import HomeScreen from '../screens/HomeScreen'
 import VerseScreen from '../screens/VerseScreen'
 import SurahScreen from '../screens/SurahScreen'
 import JuzScreen from '../screens/JuzScreen'
@@ -23,8 +23,8 @@ const AppNavigator = () => {
         {/* Welcome/Onboarding Screen */}
         <Stack.Screen name="Welcome" component={WelcomeScreen} />
         
-        {/* Main App with Tabs */}
-        <Stack.Screen name="MainApp" component={TabNavigator} />
+        {/* Main Home Screen (no tabs) */}
+        <Stack.Screen name="MainApp" component={HomeScreen} />
         
         {/* Individual Screens */}
         <Stack.Screen 
@@ -34,9 +34,9 @@ const AppNavigator = () => {
             headerShown: true,
             headerTitle: 'Juz',
             headerStyle: {
-              backgroundColor: '#F8F5EF',
+              backgroundColor: '#FAF5EC',
             },
-            headerTintColor: '#407F7E',
+            headerTintColor: '#4F6866',
           }}
         />
         <Stack.Screen 
@@ -46,9 +46,9 @@ const AppNavigator = () => {
             headerShown: true,
             headerTitle: 'Surah',
             headerStyle: {
-              backgroundColor: '#F8F5EF',
+              backgroundColor: '#FAF5EC',
             },
-            headerTintColor: '#407F7E',
+            headerTintColor: '#4F6866',
           }}
         />
         <Stack.Screen 
@@ -58,9 +58,9 @@ const AppNavigator = () => {
             headerShown: true,
             headerTitle: 'Verse',
             headerStyle: {
-              backgroundColor: '#F8F5EF',
+              backgroundColor: '#FAF5EC',
             },
-            headerTintColor: '#407F7E',
+            headerTintColor: '#4F6866',
           }}
         />
       </Stack.Navigator>

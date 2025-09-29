@@ -7,11 +7,13 @@ import {
   TextInput,
   FlatList,
   TouchableOpacity,
+  ActivityIndicator,
 } from 'react-native'
 import { LinearGradient } from 'expo-linear-gradient'
 import { Ionicons } from '@expo/vector-icons'
 import { Colors, Typography, Spacing, BorderRadii } from '../theme'
 import SearchResultCard from '../components/SearchResultCard'
+import { quranAPI } from '../config/supabase'
 
 const SearchScreen = ({ navigation }) => {
   const [searchQuery, setSearchQuery] = useState('')
@@ -54,21 +56,48 @@ const SearchScreen = ({ navigation }) => {
 
   useEffect(() => {
     if (searchQuery.length > 2) {
-      setIsSearching(true)
-      // Simulate search delay
-      const timer = setTimeout(() => {
-        setSearchResults(sampleResults.filter(result => 
-          result.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
-          result.translation.toLowerCase().includes(searchQuery.toLowerCase())
-        ))
-        setIsSearching(false)
-      }, 500)
-      
-      return () => clearTimeout(timer)
+      performSearch()
     } else {
       setSearchResults([])
     }
   }, [searchQuery])
+
+  const performSearch = async () => {
+    try {
+      setIsSearching(true)
+      const results = await quranAPI.searchAyats(searchQuery)
+      
+      if (results && results.length > 0) {
+        // Transform database results to match component format
+        const transformedResults = results.map((item, index) => ({
+          id: item.id,
+          title: item.surah?.name_arabic || "Unknown Surah",
+          subtitle: `Surah ${item.surah?.surah_number} ${item.surah?.name_english} Verse`,
+          description: `Verse ${item.ayat_number}`,
+          tags: `Tags: ${item.keywords?.join(', ') || 'No tags'}`,
+          arabicText: item.text_arabic,
+          translation: item.teacher_translation || item.teacher_commentary || "No translation available",
+          variant: index % 3
+        }))
+        setSearchResults(transformedResults)
+      } else {
+        // Fallback to sample results if no database results
+        setSearchResults(sampleResults.filter(result => 
+          result.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
+          result.translation.toLowerCase().includes(searchQuery.toLowerCase())
+        ))
+      }
+    } catch (error) {
+      console.error('Search error:', error)
+      // Fallback to sample results on error
+      setSearchResults(sampleResults.filter(result => 
+        result.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
+        result.translation.toLowerCase().includes(searchQuery.toLowerCase())
+      ))
+    } finally {
+      setIsSearching(false)
+    }
+  }
 
   const handleResultPress = (result) => {
     navigation.navigate('Verse', {

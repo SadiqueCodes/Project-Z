@@ -72,49 +72,10 @@ const SurahScreen = ({ navigation, route }) => {
         juzNumber: surahInfo.juzNumber
       })}
     >
-      <View style={styles.verseHeader}>
-        <View style={styles.verseNumber}>
-          <Text style={styles.verseNumberText}>{item.number}</Text>
-        </View>
-        <TouchableOpacity 
-          style={styles.bookmarkButton}
-          onPress={() => toggleBookmark(item.id)}
-        >
-          <Ionicons 
-            name={bookmarkedVerses.includes(item.id) ? "bookmark" : "bookmark-outline"} 
-            size={20} 
-            color={bookmarkedVerses.includes(item.id) ? Colors.secondary.goldMedium : Colors.neutrals.grayTextLight} 
-          />
-        </TouchableOpacity>
-      </View>
-      
+      <Text style={styles.verseNumber}>Ayat {item.number}</Text>
       <Text style={styles.arabicText}>{item.arabicText}</Text>
-      <Text style={styles.translationText}>{item.translation}</Text>
-      
-      {item.teacherNotes && (
-        <View style={styles.notesPreview}>
-          <Text style={styles.notesLabel}>Teacher's Note:</Text>
-          <Text style={styles.notesText} numberOfLines={2}>
-            {item.teacherNotes}
-          </Text>
-        </View>
-      )}
-      
-      <View style={styles.verseFooter}>
-        <TouchableOpacity style={styles.actionButton}>
-          <Ionicons name="play-circle-outline" size={16} color={Colors.primary.tealDark} />
-          <Text style={styles.actionText}>Listen</Text>
-        </TouchableOpacity>
-        
-        <TouchableOpacity style={styles.actionButton}>
-          <Ionicons name="share-outline" size={16} color={Colors.primary.tealDark} />
-          <Text style={styles.actionText}>Share</Text>
-        </TouchableOpacity>
-        
-        <View style={styles.expandIndicator}>
-          <Ionicons name="chevron-forward" size={16} color={Colors.neutrals.grayTextLight} />
-        </View>
-      </View>
+      <Text style={styles.translationText} numberOfLines={2}>{item.translation}</Text>
+      <Ionicons name="chevron-forward" size={16} color="#4F6866" />
     </TouchableOpacity>
   )
 

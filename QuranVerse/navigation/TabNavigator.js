@@ -1,7 +1,6 @@
 import React from 'react'
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs'
 import { Ionicons } from '@expo/vector-icons'
-import { Colors } from '../theme'
 
 // Import screens (will create these next)
 import HomeScreen from '../screens/HomeScreen'
@@ -39,29 +38,26 @@ const TabNavigator = () => {
               iconName = 'home-outline'
           }
 
-          return <Ionicons name={iconName} size={focused ? 24 : 22} color={color} />
+          return <Ionicons name={iconName} size={focused ? 20 : 18} color={color} />
         },
-        tabBarActiveTintColor: Colors.neutrals.white,
-        tabBarInactiveTintColor: Colors.primary.tealLight,
+        tabBarActiveTintColor: '#FFFFFF',
+        tabBarInactiveTintColor: '#B4DADA',
         tabBarStyle: {
-          backgroundColor: Colors.primary.tealDark,
-          height: 60,
-          borderTopLeftRadius: 16,
-          borderTopRightRadius: 16,
-          paddingTop: 8,
-          paddingBottom: 8,
-          shadowColor: '#000000',
-          shadowOffset: {
-            width: 0,
-            height: -4,
-          },
-          shadowOpacity: 0.1,
-          shadowRadius: 15,
-          elevation: 10,
+          backgroundColor: '#7A9A95',
+          height: 50,
+          borderTopLeftRadius: 12,
+          borderTopRightRadius: 12,
+          paddingTop: 4,
+          paddingBottom: 4,
+          position: 'absolute',
+          bottom: 0,
+          left: 0,
+          right: 0,
         },
         tabBarLabelStyle: {
-          fontSize: 11,
+          fontSize: 10,
           fontWeight: '500',
+          marginTop: 2,
         },
         headerShown: false,
       })}

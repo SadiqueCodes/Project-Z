@@ -1,347 +1,421 @@
 {
     "designSystem": {
-      "name": "QuranVerse_Aesthetic",
-      "description": "Comprehensive design system for QuranVerse app, inspired by traditional Islamic art, floral motifs, and illuminated manuscripts, with a calm and pleasing aesthetic.",
+      "name": "QuranVerse_HomeDashboard_V2_Detailed_Revised",
+      "description": "Highly detailed JSON profile for the QuranVerse Home Dashboard screen, capturing all visual elements, colors, textures, sizes, and specific styling conventions, including explicit background embroidery/patterns for cards and precise border applications.",
       "colorPalette": {
-        "primary": {
-          "teal_dark": "#407F7E",
-          "teal_medium": "#7DBABA",
-          "teal_light": "#B4DADA"
-        },
-        "secondary": {
-          "gold_dark": "#8C6A3C",
-          "gold_medium": "#D4AC64",
-          "gold_light": "#F2E8D7"
+        "base": {
+          "white": "#FFFFFF",
+          "black": "#000000"
         },
         "backgrounds": {
-          "cream_light": "#F8F5EF",
-          "parchment": "#F2E8D7"
+          "device_frame_bg": "#D0C9C2",
+          "app_screen_bg": "#FAF5EC",
+          "app_screen_border": "#E8E2D9"
         },
-        "accents": {
-          "rose_dusty": "#C8A3A3",
-          "sage_green": "#A3C8A3",
-          "lavender_soft": "#C8A3C8"
-        },
-        "neutrals": {
+        "text": {
+          "primary_dark_teal": "#4F6866",
+          "secondary_light_grey": "#A0A0A0",
           "white": "#FFFFFF",
-          "black": "#000000",
-          "gray_text_dark": "#333333",
-          "gray_text_light": "#666666",
-          "gray_border": "#E0E0E0"
+          "cream_detail": "#F2E8D7"
+        },
+        "gradients": {
+          "top_nav_bg": {
+            "start": "#F8F5EF",
+            "end": "#E7E0D3",
+            "direction": "180deg"
+          },
+          "continue_reading_card_bg": {
+            "start": "#7F968B",
+            "end": "#6B817A",
+            "direction": "135deg"
+          }
+        },
+        "card_backgrounds": {
+          "juz_blue_light": "#C9DCE5",
+          "juz_cream_light": "#E8E2D9",
+          "juz_rose_light": "#D4CBCD",
+          "juz_lavender_light": "#D4D5DF"
+        },
+        "juz_progress_ring": {
+          "fill_color": "#D4AC64",
+          "empty_color": "#D7D7D7",
+          "text_color": "#4F6866"
+        },
+        "progress_goals": {
+          "card_bg": "#F2E8D7",
+          "progress_fill": "#D4AC64",
+          "progress_empty": "#E0E0E0",
+          "text_color": "#4F6866",
+          "light_text_color": "#A0A0A0"
+        },
+        "icons": {
+          "menu_search_color": "#4F6866",
+          "bottom_nav_default": "#C9DCE5",
+          "bottom_nav_active": "#FFFFFF"
+        },
+        "borders": {
+          "thin_ornate": "#D4AC64"
         }
       },
       "typography": {
-        "arabic": {
-          "fontFamily": "Noto Naskh Arabic, serif",
-          "heading1": { "fontSize": "2.5rem", "fontWeight": "bold", "color": "#407F7E" },
-          "heading2": { "fontSize": "2rem", "fontWeight": "bold", "color": "#407F7E" },
-          "bodyLarge": { "fontSize": "1.5rem", "fontWeight": "normal", "color": "#333333" },
-          "bodyRegular": { "fontSize": "1.2rem", "fontWeight": "normal", "color": "#333333" }
+        "app_title": {
+          "font_family": "serif",
+          "font_size": "20px",
+          "font_weight": "normal",
+          "color": "#4F6866"
         },
-        "latin": {
-          "fontFamily": "serif, sans-serif",
-          "appTitle": { "fontSize": "1.8rem", "fontWeight": "600", "color": "#407F7E" },
-          "sectionTitle": { "fontSize": "1.3rem", "fontWeight": "600", "color": "#407F7E" },
-          "cardTitle": { "fontSize": "1.1rem", "fontWeight": "500", "color": "#407F7E" },
-          "bodyText": { "fontSize": "0.95rem", "fontWeight": "normal", "color": "#333333" },
-          "smallText": { "fontSize": "0.8rem", "fontWeight": "normal", "color": "#666666" },
-          "buttonText": { "fontSize": "1rem", "fontWeight": "500", "color": "#FFFFFF" }
+        "section_header": {
+          "font_family": "sans-serif",
+          "font_size": "18px",
+          "font_weight": "600",
+          "color": "#4F6866"
+        },
+        "card_title_arabic": {
+          "font_family": "Noto Naskh Arabic, serif",
+          "font_size": "32px",
+          "font_weight": "bold",
+          "color": "#4F6866"
+        },
+        "card_subtitle_latin": {
+          "font_family": "serif",
+          "font_size": "11px",
+          "font_weight": "normal",
+          "color": "#4F6866"
+        },
+        "card_detail_latin": {
+          "font_family": "serif",
+          "font_size": "9px",
+          "font_weight": "normal",
+          "color": "#4F6866"
+        },
+        "continue_reading_title": {
+          "font_family": "sans-serif",
+          "font_size": "18px",
+          "font_weight": "600",
+          "color": "#FFFFFF"
+        },
+        "continue_reading_surah": {
+          "font_family": "serif",
+          "font_size": "16px",
+          "font_weight": "normal",
+          "color": "#FFFFFF"
+        },
+        "continue_reading_verse": {
+          "font_family": "serif",
+          "font_size": "14px",
+          "font_weight": "normal",
+          "color": "rgba(255, 255, 255, 0.7)"
+        },
+        "progress_percentage_large": {
+          "font_family": "sans-serif",
+          "font_size": "20px",
+          "font_weight": "bold",
+          "color": "#4F6866"
+        },
+        "progress_label_small": {
+          "font_family": "sans-serif",
+          "font_size": "10px",
+          "font_weight": "normal",
+          "color": "#4F6866"
+        },
+        "progress_goal_text": {
+          "font_family": "serif",
+          "font_size": "12px",
+          "font_weight": "normal",
+          "color": "#4F6866"
+        },
+        "bottom_nav_label": {
+          "font_family": "sans-serif",
+          "font_size": "10px",
+          "font_weight": "normal",
+          "color_default": "#C9DCE5",
+          "color_active": "#FFFFFF"
         }
       },
-      "spacing": {
-        "xs": "4px",
-        "sm": "8px",
-        "md": "16px",
-        "lg": "24px",
-        "xl": "32px"
+      "dimensions": {
+        "app_screen_width": "350px",
+        "app_screen_height": "650px",
+        "top_nav_height": "60px",
+        "bottom_nav_height": "60px",
+        "card_border_radius_lg": "12px",
+        "card_border_radius_md": "8px",
+        "juz_card_width": "140px",
+        "juz_card_height": "160px",
+        "progress_circle_size": "60px"
       },
-      "borderRadii": {
-        "none": "0px",
-        "sm": "4px",
-        "md": "8px",
-        "lg": "12px",
-        "full": "9999px"
-      },
-      "shadows": {
-        "card_subtle": "0px 2px 8px rgba(0, 0, 0, 0.1)",
-        "card_elevated": "0px 4px 15px rgba(0, 0, 0, 0.15)"
+      "visualEffects": {
+        "shadows": {
+          "card_subtle": "0px 2px 8px rgba(0, 0, 0, 0.1)",
+          "bottom_nav_elevated": "0px -4px 15px rgba(0, 0, 0, 0.1)"
+        },
+        "embroidery_patterns": {
+          "top_nav_center": {
+            "pattern_name": "QuranVerse_FloralCrest",
+            "color": "#D4AC64",
+            "size": "40px x 20px",
+            "placement": "centered below app title"
+          },
+          "section_divider_vine": {
+            "pattern_name": "QuranVerse_VineBorder_Thin",
+            "color": "#D4AC64",
+            "thickness": "1px",
+            "style": "continuous_line_art",
+            "padding_y": "16px"
+          },
+          "juz_card_corner_flourish": {
+            "pattern_name": "QuranVerse_CornerFlourish_Subtle",
+            "color": "rgba(212, 172, 100, 0.5)",
+            "size": "10px x 10px",
+            "placement": "all four corners, inside card border",
+            "opacity": "0.5"
+          },
+          "progress_goals_card_sides": {
+            "pattern_name": "QuranVerse_SideScroll_Delicate",
+            "color": "#D4AC64",
+            "thickness": "1px",
+            "placement": "vertically along left and right edges, inside padding",
+            "opacity": "0.6"
+          }
+        },
+        "textures": {
+          "app_screen_bg_texture": {
+            "type": "subtle_paper_grain",
+            "opacity": "0.3",
+            "blend_mode": "overlay",
+            "color_filter": "rgba(248, 245, 239, 0.5)"
+          },
+          "card_bg_arabesque_overlay": {
+            "type": "very_faint_arabesque_pattern",
+            "opacity": "0.1",
+            "blend_mode": "soft-light",
+            "color": "#D4AC64"
+          }
+        }
       },
       "elementStyling": {
-        "appContainer": {
-          "background": "linear-gradient(180deg, #F8F5EF 0%, #E7E0D3 100%)",
-          "padding": "md"
+        "deviceFrame": {
+          "color": "#333333",
+          "shadow": "0px 20px 50px rgba(0,0,0,0.2)"
+        },
+        "appScreen": {
+          "background_color": "#FAF5EC",
+          "background_texture": "textures.app_screen_bg_texture",
+          "border": "1px solid #E8E2D9",
+          "border_radius": "20px"
         },
         "topNavigationBar": {
           "container": {
-            "background": "linear-gradient(180deg, #F8F5EF 0%, #E7E0D3 100%)",
+            "background_gradient": "gradients.top_nav_bg",
             "height": "60px",
-            "borderBottom": "none",
-            "shadow": "none",
-            "padding": "md"
+            "padding": "0 16px",
+            "border_bottom": "none",
+            "logo_embroidery": "embroidery_patterns.top_nav_center"
           },
-          "appLogo": {
-            "text_color": "#407F7E",
-            "fontSize": "1.8rem",
-            "fontWeight": "600"
-          },
-          "icons": {
-            "fill": "#407F7E",
+          "hamburger_icon": {
+            "fill": "#4F6866",
             "size": "24px"
+          },
+          "app_title_text": {
+            "style": "typography.app_title"
+          },
+          "search_icon": {
+            "fill": "#4F6866",
+            "size": "24px"
+          }
+        },
+        "continueReadingCard": {
+          "container": {
+            "background_gradient": "gradients.continue_reading_card_bg",
+            "border": "1px solid #4F6866",
+            "border_radius": "card_border_radius_lg",
+            "shadow": "shadows.card_subtle",
+            "margin": "16px",
+            "padding": "16px",
+            "background_pattern_overlay": {
+              "type": "subtle_floral_leaf_motif",
+              "color": "rgba(255, 255, 255, 0.1)",
+              "opacity": "0.1",
+              "size": "60px x 60px",
+              "repeat": "space"
+            }
+          },
+          "title_text": {
+            "text": "Continue Reading",
+            "style": "typography.continue_reading_title"
+          },
+          "surah_name_text": {
+            "text": "Surah Al-Baqarah (2) Verse 105",
+            "style": "typography.continue_reading_surah"
+          },
+          "meta_text": {
+            "text": "Boculation: Medium | Verses 288",
+            "style": "typography.continue_reading_verse",
+            "color": "rgba(255, 255, 255, 0.7)"
+          },
+          "meta_dot_icon": {
+            "shape": "circle",
+            "size": "6px",
+            "background_color": "cream_detail"
+          }
+        },
+        "quranOverviewSection": {
+          "header": {
+            "text": "Quran Overview",
+            "style": "typography.section_header",
+            "margin_top": "24px",
+            "margin_left": "16px"
+          },
+          "divider_above_header": {
+            "embroidery": "embroidery_patterns.section_divider_vine",
+            "margin_bottom": "8px"
+          },
+          "tabs_container": {
+            "background": "#D7D7D7",
+            "border_radius": "full",
+            "padding": "4px",
+            "margin": "16px auto",
+            "width": "120px"
+          },
+          "tab_item_active": {
+            "background_color": "#4F6866",
+            "text_color": "#FFFFFF",
+            "border_radius": "full"
+          },
+          "tab_item_inactive": {
+            "background_color": "transparent",
+            "text_color": "#4F6866",
+            "border_radius": "full"
+          },
+          "juzCardsGrid": {
+            "display": "grid",
+            "grid_template_columns": "repeat(2, 1fr)",
+            "gap": "12px",
+            "padding": "0 16px 24px 16px"
+          },
+          "juzCard": {
+            "container": {
+              "width": "juz_card_width",
+              "height": "juz_card_height",
+              "background_color_variants": [
+                "card_backgrounds.juz_blue_light",
+                "card_backgrounds.juz_cream_light",
+                "card_backgrounds.juz_rose_light",
+                "card_backgrounds.juz_lavender_light"
+              ],
+              "border": "1px solid rgba(212, 172, 100, 0.4)",
+              "border_radius": "card_border_radius_lg",
+              "shadow": "shadows.card_subtle",
+              "padding": "12px",
+              "background_texture": "textures.card_bg_arabesque_overlay",
+              "embroidery_corners": "embroidery_patterns.juz_card_corner_flourish"
+            },
+            "arabic_title": {
+              "style": "typography.card_title_arabic",
+              "text_align": "center",
+              "margin_bottom": "8px"
+            },
+            "latin_subtitle": {
+              "style": "typography.card_subtitle_latin",
+              "text_align": "center"
+            },
+            "latin_detail": {
+              "style": "typography.card_detail_latin",
+              "text_align": "center",
+              "color": "rgba(79, 104, 102, 0.7)"
+            },
+            "progress_ring": {
+              "size": "progress_circle_size",
+              "stroke_width": "3px",
+              "fill_color": "juz_progress_ring.fill_color",
+              "empty_color": "juz_progress_ring.empty_color",
+              "text_color": "juz_progress_ring.text_color",
+              "margin_top": "8px",
+              "embroidery_outer_ring": {
+                "pattern_name": "QuranVerse_ThinGoldRing",
+                "color": "juz_progress_ring.fill_color",
+                "thickness": "0.5px",
+                "offset": "2px",
+                "style": "subtle_etch"
+              }
+            }
+          }
+        },
+        "myProgressGoalsSection": {
+          "container": {
+            "background_color": "progress_goals.card_bg",
+            "border": "1px solid #D4AC64",
+            "border_radius": "card_border_radius_lg",
+            "shadow": "shadows.card_subtle",
+            "margin": "24px 16px",
+            "padding": "16px",
+            "background_texture": "textures.card_bg_arabesque_overlay",
+            "embroidery_side_borders": "embroidery_patterns.progress_goals_card_sides"
+          },
+          "header_text": {
+            "text": "My Progress & Goals",
+            "style": "typography.section_header",
+            "margin_bottom": "12px"
+          },
+          "progress_circle": {
+            "size": "progress_circle_size",
+            "stroke_width": "4px",
+            "fill_color": "progress_goals.progress_fill",
+            "empty_color": "progress_goals.progress_empty",
+            "percentage_text": {
+              "text": "15%",
+              "style": "typography.progress_percentage_large",
+              "color": "progress_goals.text_color"
+            },
+            "label_text": {
+              "text": "Completed",
+              "style": "typography.progress_label_small",
+              "color": "progress_goals.text_color"
+            }
+          },
+          "streak_text": {
+            "text": "Current Streak: 7 Days",
+            "style": "typography.progress_goal_text",
+            "color": "progress_goals.text_color",
+            "margin_left": "16px"
+          },
+          "daily_goal_text": {
+            "text": "Daily Goal: Read 1 Juz' (0/1 Completed)",
+            "style": "typography.progress_goal_text",
+            "color": "progress_goals.light_text_color",
+            "margin_left": "16px",
+            "margin_top": "4px"
           }
         },
         "bottomNavigationBar": {
           "container": {
-            "background": "#407F7E",
-            "height": "60px",
-            "borderTopLeftRadius": "16px",
-            "borderTopRightRadius": "16px",
-            "shadow": "0px -4px 15px rgba(0, 0, 0, 0.1)",
-            "paddingTop": "sm"
+            "background_color": "#4F6866",
+            "height": "bottom_nav_height",
+            "border_top_left_radius": "16px",
+            "border_top_right_radius": "16px",
+            "shadow": "shadows.bottom_nav_elevated",
+            "padding_top": "8px"
           },
-          "icon_default": {
-            "fill": "#B4DADA",
-            "label_color": "#B4DADA",
-            "fontSize": "0.7rem"
-          },
-          "icon_active": {
-            "fill": "#FFFFFF",
-            "label_color": "#FFFFFF",
-            "fontSize": "0.7rem"
+          "icon_item": {
+            "default_fill": "icons.bottom_nav_default",
+            "active_fill": "icons.bottom_nav_active",
+            "label_style_default": "typography.bottom_nav_label.color_default",
+            "label_style_active": "typography.bottom_nav_label.color_active",
+            "icon_size": "24px",
+            "label_margin_top": "2px"
           }
-        },
-        "buttons": {
-          "primary": {
-            "background": "#407F7E",
-            "text_color": "#FFFFFF",
-            "border_radius": "md",
-            "padding_x": "xl",
-            "padding_y": "md",
-            "font_size": "1rem",
-            "hover_background": "#30605F",
-            "shadow": "none"
-          },
-          "secondary": {
-            "background": "transparent",
-            "border": "1px solid #407F7E",
-            "text_color": "#407F7E",
-            "border_radius": "md",
-            "padding_x": "xl",
-            "padding_y": "md",
-            "font_size": "1rem",
-            "hover_background": "rgba(64, 127, 126, 0.1)",
-            "shadow": "none"
-          },
-          "toggle_switch": {
-            "container_background": "#B4DADA",
-            "active_thumb_background": "#407F7E",
-            "inactive_thumb_background": "#F8F5EF",
-            "text_color_active": "#FFFFFF",
-            "text_color_inactive": "#407F7E",
-            "border_radius": "full",
-            "shadow": "none"
-          }
-        },
-        "cards": {
-          "default": {
-            "background": "#F8F5EF",
-            "border": "1px solid #E0E0E0",
-            "border_radius": "lg",
-            "shadow": "card_subtle",
-            "padding": "md",
-            "text_color": "#333333"
-          },
-          "juz_entry_card": {
-            "background_gradient": {
-              "start": "#F8F5EF",
-              "end": "#E7E0D3",
-              "direction": "135deg"
-            },
-            "border": "1px solid #D4AC64",
-            "border_radius": "lg",
-            "shadow": "card_subtle",
-            "padding": "md",
-            "arabic_text_color": "#407F7E",
-            "latin_text_color": "#666666",
-            "progress_ring_color_fill": "#D4AC64",
-            "progress_ring_color_empty": "#E0E0E0",
-            "progress_text_color": "#407F7E"
-          },
-          "continue_reading_card": {
-            "background_gradient": {
-              "start": "#7DBABA",
-              "end": "#407F7E",
-              "direction": "135deg"
-            },
-            "border": "none",
-            "border_radius": "lg",
-            "shadow": "card_elevated",
-            "padding": "lg",
-            "text_color": "#FFFFFF",
-            "surah_name_color": "#FFFFFF",
-            "verse_number_color": "#FFFFFF"
-          },
-          "progress_goals_card": {
-            "background": "#F2E8D7",
-            "border": "1px solid #D4AC64",
-            "border_radius": "lg",
-            "shadow": "card_subtle",
-            "padding": "md",
-            "header_color": "#407F7E",
-            "text_color": "#333333",
-            "progress_circle_color_fill": "#D4AC64",
-            "progress_circle_color_empty": "#E0E0E0",
-            "progress_percentage_color": "#407F7E"
-          },
-          "search_result_card": {
-            "background_color_variants": {
-              "variant1": "#F8F5EF",
-              "variant2": "#E7E0D3",
-              "variant3": "#F2E8D7"
-            },
-            "border": "1px solid #E0E0E0",
-            "border_radius": "md",
-            "shadow": "none",
-            "padding": "sm",
-            "title_color": "#407F7E",
-            "snippet_color": "#333333",
-            "meta_color": "#666666"
-          },
-          "bookmark_card": {
-            "background_color_variants": {
-              "variant1": "#F8F5EF",
-              "variant2": "#E7E0D3",
-              "variant3": "#F2E8D7"
-            },
-            "border": "1px solid #E0E0E0",
-            "border_radius": "md",
-            "shadow": "none",
-            "padding": "sm",
-            "surah_verse_color": "#407F7E",
-            "arabic_text_color": "#333333",
-            "translation_text_color": "#666666",
-            "bookmark_icon_fill": "#D4AC64"
-          }
-        },
-        "icons": {
-          "navigation_icons_default": {
-            "fill": "#B4DADA",
-            "size": "22px",
-            "container_background": "none"
-          },
-          "navigation_icons_active": {
-            "fill": "#FFFFFF",
-            "size": "24px",
-            "container_background": "none",
-            "effect": "subtle_glow"
-          },
-          "action_icons_default": {
-            "fill": "#407F7E",
-            "size": "20px",
-            "container_background": "none"
-          },
-          "verse_number_icon": {
-            "fill": "#FFFFFF",
-            "container_background": "#D4AC64",
-            "border_radius": "full",
-            "size": "28px",
-            "text_color": "#FFFFFF"
-          }
-        },
-        "textElements": {
-          "surah_header_arabic": {
-            "color": "#407F7E",
-            "font_size": "2rem",
-            "font_weight": "bold"
-          },
-          "surah_header_latin": {
-            "color": "#407F7E",
-            "font_size": "1.5rem",
-            "font_weight": "600"
-          },
-          "verse_arabic": {
-            "color": "#333333",
-            "font_size": "1.5rem",
-            "line_height": "1.8em"
-          },
-          "verse_translation": {
-            "color": "#666666",
-            "font_size": "0.95rem",
-            "line_height": "1.5em"
-          },
-          "bismillah": {
-            "color": "#407F7E",
-            "font_size": "1.3rem",
-            "font_weight": "normal"
-          },
-          "meta_data": {
-            "color": "#666666",
-            "font_size": "0.85rem"
-          }
-        },
-        "inputFields": {
-          "search_bar": {
-            "background": "#F8F5EF",
-            "border": "1px solid #E0E0E0",
-            "border_radius": "md",
-            "text_color": "#333333",
-            "placeholder_color": "#999999",
-            "padding_x": "md",
-            "padding_y": "sm",
-            "icon_fill": "#666666",
-            "shadow": "none"
-          }
-        }
-      },
-      "visualEffects": {
-        "floralMotifs": {
-          "placement": ["topNavigationBar_appLogo_surround", "continueReadingCard_background_subtle", "juzEntryCard_background_subtle", "progressGoalsCard_background_subtle", "screen_borders_decorative_corners", "bookmarkCard_background_subtle"],
-          "color": "rgba(242, 232, 215, 0.6)",
-          "opacity": "0.6",
-          "style": "subtle_embossed_line_art"
-        },
-        "geometricPatterns": {
-          "placement": ["juzEntryCard_background_subtle", "progressGoalsCard_background_subtle"],
-          "color": "rgba(224, 224, 224, 0.4)",
-          "opacity": "0.4",
-          "style": "very_faint_overlay"
-        },
-        "parchmentTexture": {
-          "placement": ["verseDisplayArea_background", "searchResultCard_background", "bookmarkCard_background"],
-          "opacity": "0.8",
-          "blendMode": "overlay"
-        },
-        "pearlGlow": {
-          "placement": ["activeNavigationIcon", "progressRing_fill", "continueReadingCard_text_subtle_glow", "splashScreen_logo_subtle_glow"],
-          "color": "rgba(255, 255, 255, 0.7)",
-          "spread": "4px",
-          "blur": "8px"
-        }
-      },
-      "componentStates": {
-        "button": {
-          "default": { "background": "#407F7E", "text_color": "#FFFFFF" },
-          "hover": { "background": "#30605F", "text_color": "#FFFFFF" },
-          "active": { "background": "#20504F", "text_color": "#FFFFFF", "transform": "scale(0.98)" },
-          "disabled": { "background": "#B4DADA", "text_color": "#F8F5EF" }
-        },
-        "navigationIcon": {
-          "default": { "fill": "#B4DADA", "label_color": "#B4DADA" },
-          "active": { "fill": "#FFFFFF", "label_color": "#FFFFFF", "effect": "pearlGlow" }
-        },
-        "card": {
-          "default": { "shadow": "card_subtle" },
-          "hover": { "shadow": "card_elevated", "transform": "translateY(-2px)" },
-          "active": { "shadow": "card_subtle", "transform": "scale(0.99)" }
         }
       },
       "doNotRules": [
-        "DO NOT apply card background gradients or patterns to icons or text elements directly.",
-        "DO NOT use button background colors for general text elements; use specific text colors.",
-        "DO NOT place shadows on text elements; shadows are for containers and cards.",
-        "DO NOT use navigation icon colors for action icons, and vice-versa, unless explicitly specified for a shared state.",
-        "DO NOT apply the 'pearlGlow' effect universally; it is reserved for active states or focal brand elements.",
-        "DO NOT use bright, saturated colors. Maintain the muted, calm palette.",
-        "DO NOT apply strong, modern geometric patterns; use subtle, traditional Islamic-inspired motifs."
+        "DO NOT apply large, modern geometric patterns. Use subtle, traditional Islamic-inspired motifs.",
+        "DO NOT use bright, neon, or overly saturated colors. Maintain the muted, calm, and traditional palette.",
+        "DO NOT use sharp, angular borders or shadows. Borders should be thin and subtle, shadows soft and diffuse.",
+        "DO NOT apply gradients to icons or smaller text elements directly; they are for larger backgrounds or prominent buttons.",
+        "DO NOT use transparent or glassmorphism effects for cards; use solid, pastel backgrounds with subtle textures and borders.",
+        "DO NOT place text content outside of defined text areas or cards; all information should be neatly contained.",
+        "DO NOT use generic modern sans-serif fonts for Arabic text; use calligraphic or Naskh-style fonts for authenticity.",
+        "DO NOT allow icons to overlap text or other UI elements without clear purpose and interaction design.",
+        "DO NOT apply the progress ring styling (fill/empty colors, text) to any element other than progress indicators.",
+        "DO NOT use strong, distracting background images; use subtle, repeating patterns or textures."
       ]
     }
   }
