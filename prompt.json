@@ -1,0 +1,347 @@
+{
+    "designSystem": {
+      "name": "QuranVerse_Aesthetic",
+      "description": "Comprehensive design system for QuranVerse app, inspired by traditional Islamic art, floral motifs, and illuminated manuscripts, with a calm and pleasing aesthetic.",
+      "colorPalette": {
+        "primary": {
+          "teal_dark": "#407F7E",
+          "teal_medium": "#7DBABA",
+          "teal_light": "#B4DADA"
+        },
+        "secondary": {
+          "gold_dark": "#8C6A3C",
+          "gold_medium": "#D4AC64",
+          "gold_light": "#F2E8D7"
+        },
+        "backgrounds": {
+          "cream_light": "#F8F5EF",
+          "parchment": "#F2E8D7"
+        },
+        "accents": {
+          "rose_dusty": "#C8A3A3",
+          "sage_green": "#A3C8A3",
+          "lavender_soft": "#C8A3C8"
+        },
+        "neutrals": {
+          "white": "#FFFFFF",
+          "black": "#000000",
+          "gray_text_dark": "#333333",
+          "gray_text_light": "#666666",
+          "gray_border": "#E0E0E0"
+        }
+      },
+      "typography": {
+        "arabic": {
+          "fontFamily": "Noto Naskh Arabic, serif",
+          "heading1": { "fontSize": "2.5rem", "fontWeight": "bold", "color": "#407F7E" },
+          "heading2": { "fontSize": "2rem", "fontWeight": "bold", "color": "#407F7E" },
+          "bodyLarge": { "fontSize": "1.5rem", "fontWeight": "normal", "color": "#333333" },
+          "bodyRegular": { "fontSize": "1.2rem", "fontWeight": "normal", "color": "#333333" }
+        },
+        "latin": {
+          "fontFamily": "serif, sans-serif",
+          "appTitle": { "fontSize": "1.8rem", "fontWeight": "600", "color": "#407F7E" },
+          "sectionTitle": { "fontSize": "1.3rem", "fontWeight": "600", "color": "#407F7E" },
+          "cardTitle": { "fontSize": "1.1rem", "fontWeight": "500", "color": "#407F7E" },
+          "bodyText": { "fontSize": "0.95rem", "fontWeight": "normal", "color": "#333333" },
+          "smallText": { "fontSize": "0.8rem", "fontWeight": "normal", "color": "#666666" },
+          "buttonText": { "fontSize": "1rem", "fontWeight": "500", "color": "#FFFFFF" }
+        }
+      },
+      "spacing": {
+        "xs": "4px",
+        "sm": "8px",
+        "md": "16px",
+        "lg": "24px",
+        "xl": "32px"
+      },
+      "borderRadii": {
+        "none": "0px",
+        "sm": "4px",
+        "md": "8px",
+        "lg": "12px",
+        "full": "9999px"
+      },
+      "shadows": {
+        "card_subtle": "0px 2px 8px rgba(0, 0, 0, 0.1)",
+        "card_elevated": "0px 4px 15px rgba(0, 0, 0, 0.15)"
+      },
+      "elementStyling": {
+        "appContainer": {
+          "background": "linear-gradient(180deg, #F8F5EF 0%, #E7E0D3 100%)",
+          "padding": "md"
+        },
+        "topNavigationBar": {
+          "container": {
+            "background": "linear-gradient(180deg, #F8F5EF 0%, #E7E0D3 100%)",
+            "height": "60px",
+            "borderBottom": "none",
+            "shadow": "none",
+            "padding": "md"
+          },
+          "appLogo": {
+            "text_color": "#407F7E",
+            "fontSize": "1.8rem",
+            "fontWeight": "600"
+          },
+          "icons": {
+            "fill": "#407F7E",
+            "size": "24px"
+          }
+        },
+        "bottomNavigationBar": {
+          "container": {
+            "background": "#407F7E",
+            "height": "60px",
+            "borderTopLeftRadius": "16px",
+            "borderTopRightRadius": "16px",
+            "shadow": "0px -4px 15px rgba(0, 0, 0, 0.1)",
+            "paddingTop": "sm"
+          },
+          "icon_default": {
+            "fill": "#B4DADA",
+            "label_color": "#B4DADA",
+            "fontSize": "0.7rem"
+          },
+          "icon_active": {
+            "fill": "#FFFFFF",
+            "label_color": "#FFFFFF",
+            "fontSize": "0.7rem"
+          }
+        },
+        "buttons": {
+          "primary": {
+            "background": "#407F7E",
+            "text_color": "#FFFFFF",
+            "border_radius": "md",
+            "padding_x": "xl",
+            "padding_y": "md",
+            "font_size": "1rem",
+            "hover_background": "#30605F",
+            "shadow": "none"
+          },
+          "secondary": {
+            "background": "transparent",
+            "border": "1px solid #407F7E",
+            "text_color": "#407F7E",
+            "border_radius": "md",
+            "padding_x": "xl",
+            "padding_y": "md",
+            "font_size": "1rem",
+            "hover_background": "rgba(64, 127, 126, 0.1)",
+            "shadow": "none"
+          },
+          "toggle_switch": {
+            "container_background": "#B4DADA",
+            "active_thumb_background": "#407F7E",
+            "inactive_thumb_background": "#F8F5EF",
+            "text_color_active": "#FFFFFF",
+            "text_color_inactive": "#407F7E",
+            "border_radius": "full",
+            "shadow": "none"
+          }
+        },
+        "cards": {
+          "default": {
+            "background": "#F8F5EF",
+            "border": "1px solid #E0E0E0",
+            "border_radius": "lg",
+            "shadow": "card_subtle",
+            "padding": "md",
+            "text_color": "#333333"
+          },
+          "juz_entry_card": {
+            "background_gradient": {
+              "start": "#F8F5EF",
+              "end": "#E7E0D3",
+              "direction": "135deg"
+            },
+            "border": "1px solid #D4AC64",
+            "border_radius": "lg",
+            "shadow": "card_subtle",
+            "padding": "md",
+            "arabic_text_color": "#407F7E",
+            "latin_text_color": "#666666",
+            "progress_ring_color_fill": "#D4AC64",
+            "progress_ring_color_empty": "#E0E0E0",
+            "progress_text_color": "#407F7E"
+          },
+          "continue_reading_card": {
+            "background_gradient": {
+              "start": "#7DBABA",
+              "end": "#407F7E",
+              "direction": "135deg"
+            },
+            "border": "none",
+            "border_radius": "lg",
+            "shadow": "card_elevated",
+            "padding": "lg",
+            "text_color": "#FFFFFF",
+            "surah_name_color": "#FFFFFF",
+            "verse_number_color": "#FFFFFF"
+          },
+          "progress_goals_card": {
+            "background": "#F2E8D7",
+            "border": "1px solid #D4AC64",
+            "border_radius": "lg",
+            "shadow": "card_subtle",
+            "padding": "md",
+            "header_color": "#407F7E",
+            "text_color": "#333333",
+            "progress_circle_color_fill": "#D4AC64",
+            "progress_circle_color_empty": "#E0E0E0",
+            "progress_percentage_color": "#407F7E"
+          },
+          "search_result_card": {
+            "background_color_variants": {
+              "variant1": "#F8F5EF",
+              "variant2": "#E7E0D3",
+              "variant3": "#F2E8D7"
+            },
+            "border": "1px solid #E0E0E0",
+            "border_radius": "md",
+            "shadow": "none",
+            "padding": "sm",
+            "title_color": "#407F7E",
+            "snippet_color": "#333333",
+            "meta_color": "#666666"
+          },
+          "bookmark_card": {
+            "background_color_variants": {
+              "variant1": "#F8F5EF",
+              "variant2": "#E7E0D3",
+              "variant3": "#F2E8D7"
+            },
+            "border": "1px solid #E0E0E0",
+            "border_radius": "md",
+            "shadow": "none",
+            "padding": "sm",
+            "surah_verse_color": "#407F7E",
+            "arabic_text_color": "#333333",
+            "translation_text_color": "#666666",
+            "bookmark_icon_fill": "#D4AC64"
+          }
+        },
+        "icons": {
+          "navigation_icons_default": {
+            "fill": "#B4DADA",
+            "size": "22px",
+            "container_background": "none"
+          },
+          "navigation_icons_active": {
+            "fill": "#FFFFFF",
+            "size": "24px",
+            "container_background": "none",
+            "effect": "subtle_glow"
+          },
+          "action_icons_default": {
+            "fill": "#407F7E",
+            "size": "20px",
+            "container_background": "none"
+          },
+          "verse_number_icon": {
+            "fill": "#FFFFFF",
+            "container_background": "#D4AC64",
+            "border_radius": "full",
+            "size": "28px",
+            "text_color": "#FFFFFF"
+          }
+        },
+        "textElements": {
+          "surah_header_arabic": {
+            "color": "#407F7E",
+            "font_size": "2rem",
+            "font_weight": "bold"
+          },
+          "surah_header_latin": {
+            "color": "#407F7E",
+            "font_size": "1.5rem",
+            "font_weight": "600"
+          },
+          "verse_arabic": {
+            "color": "#333333",
+            "font_size": "1.5rem",
+            "line_height": "1.8em"
+          },
+          "verse_translation": {
+            "color": "#666666",
+            "font_size": "0.95rem",
+            "line_height": "1.5em"
+          },
+          "bismillah": {
+            "color": "#407F7E",
+            "font_size": "1.3rem",
+            "font_weight": "normal"
+          },
+          "meta_data": {
+            "color": "#666666",
+            "font_size": "0.85rem"
+          }
+        },
+        "inputFields": {
+          "search_bar": {
+            "background": "#F8F5EF",
+            "border": "1px solid #E0E0E0",
+            "border_radius": "md",
+            "text_color": "#333333",
+            "placeholder_color": "#999999",
+            "padding_x": "md",
+            "padding_y": "sm",
+            "icon_fill": "#666666",
+            "shadow": "none"
+          }
+        }
+      },
+      "visualEffects": {
+        "floralMotifs": {
+          "placement": ["topNavigationBar_appLogo_surround", "continueReadingCard_background_subtle", "juzEntryCard_background_subtle", "progressGoalsCard_background_subtle", "screen_borders_decorative_corners", "bookmarkCard_background_subtle"],
+          "color": "rgba(242, 232, 215, 0.6)",
+          "opacity": "0.6",
+          "style": "subtle_embossed_line_art"
+        },
+        "geometricPatterns": {
+          "placement": ["juzEntryCard_background_subtle", "progressGoalsCard_background_subtle"],
+          "color": "rgba(224, 224, 224, 0.4)",
+          "opacity": "0.4",
+          "style": "very_faint_overlay"
+        },
+        "parchmentTexture": {
+          "placement": ["verseDisplayArea_background", "searchResultCard_background", "bookmarkCard_background"],
+          "opacity": "0.8",
+          "blendMode": "overlay"
+        },
+        "pearlGlow": {
+          "placement": ["activeNavigationIcon", "progressRing_fill", "continueReadingCard_text_subtle_glow", "splashScreen_logo_subtle_glow"],
+          "color": "rgba(255, 255, 255, 0.7)",
+          "spread": "4px",
+          "blur": "8px"
+        }
+      },
+      "componentStates": {
+        "button": {
+          "default": { "background": "#407F7E", "text_color": "#FFFFFF" },
+          "hover": { "background": "#30605F", "text_color": "#FFFFFF" },
+          "active": { "background": "#20504F", "text_color": "#FFFFFF", "transform": "scale(0.98)" },
+          "disabled": { "background": "#B4DADA", "text_color": "#F8F5EF" }
+        },
+        "navigationIcon": {
+          "default": { "fill": "#B4DADA", "label_color": "#B4DADA" },
+          "active": { "fill": "#FFFFFF", "label_color": "#FFFFFF", "effect": "pearlGlow" }
+        },
+        "card": {
+          "default": { "shadow": "card_subtle" },
+          "hover": { "shadow": "card_elevated", "transform": "translateY(-2px)" },
+          "active": { "shadow": "card_subtle", "transform": "scale(0.99)" }
+        }
+      },
+      "doNotRules": [
+        "DO NOT apply card background gradients or patterns to icons or text elements directly.",
+        "DO NOT use button background colors for general text elements; use specific text colors.",
+        "DO NOT place shadows on text elements; shadows are for containers and cards.",
+        "DO NOT use navigation icon colors for action icons, and vice-versa, unless explicitly specified for a shared state.",
+        "DO NOT apply the 'pearlGlow' effect universally; it is reserved for active states or focal brand elements.",
+        "DO NOT use bright, saturated colors. Maintain the muted, calm palette.",
+        "DO NOT apply strong, modern geometric patterns; use subtle, traditional Islamic-inspired motifs."
+      ]
+    }
+  }
